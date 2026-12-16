@@ -1,0 +1,19 @@
+{
+  "name": "ai-storyboard-premiere",
+  "version": "0.39.0",
+  "private": true,
+  "description": "Premiere Pro UXP panel: script \u2192 shots \u2192 TTS / images / LTX video \u2192 sequence",
+  "scripts": {
+    "test": "node --test test/*.check.js",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.cep.json",
+    "package": "node tools/package.js",
+    "ui-preview": "node tools/ui-preview.js"
+  },
+  "devDependencies": {
+    "@adobe/premierepro": "27.0.0",
+    "acorn": "8.14.0",
+    "jsdom": "24.1.3",
+    "types-for-adobe": "7.2.6",
+    "typescript": "5.6.3"
+  }
+}

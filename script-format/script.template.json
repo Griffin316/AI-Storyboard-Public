@@ -1,0 +1,54 @@
+{
+  "title": "",
+  "look": "",
+  "characters": [
+    {
+      "name": "",
+      "description": "",
+      "age": "",
+      "height": "",
+      "build": "",
+      "face": "",
+      "hair": "",
+      "outfit": "",
+      "colours": "",
+      "details": "",
+      "voice": "",
+      "voiceName": ""
+    }
+  ],
+  "locations": [
+    {
+      "name": "",
+      "description": "",
+      "setting": "",
+      "layout": "",
+      "props": "",
+      "lighting": "",
+      "colours": "",
+      "details": ""
+    }
+  ],
+  "shots": [
+    {
+      "title": "",
+      "who": [],
+      "where": "",
+      "when": "",
+      "framing": "",
+      "view": "front",
+      "duration": 4,
+      "action": "",
+      "image": "",
+      "motion": "",
+      "video": "auto",
+      "lines": [
+        {
+          "speaker": "",
+          "delivery": "",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

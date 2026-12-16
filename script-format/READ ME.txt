@@ -1,0 +1,20 @@
+AI Storyboard: the JSON script format
+=====================================
+
+Besides plain text, the Script tab reads a script written as JSON. Paste it in and press
+"Break down (rules)": it is read exactly as written, with no AI and no guessing.
+
+  llm-instructions.md    the brief to give an AI assistant: paste it into a chat, put your story
+                         at the end, and it writes the whole script in this format
+  script.template.json   every field, empty: copy it and fill it in
+  script.example.json    a short filled-in example
+  script.schema.json     the format as a JSON Schema, with a description of every field.
+                         Give this to an AI assistant (or an editor that validates JSON)
+                         together with your story and ask for a script in this format.
+
+Only "shots" is required. Leave out anything you have nothing to say about.
+
+What the script says about a character or location replaces what the plugin had for them.
+Anything the script leaves out stays as it was, and "Fill in details with AI" can write the
+rest afterwards. "Save as JSON" on the Script tab writes the current story out in this format
+(script.json in the story folder), which is the easy way to get a file to edit.

@@ -1,0 +1,136 @@
+{
+  "manifestVersion": 5,
+  "id": "com.wegenit.aistoryboard",
+  "name": "AI Storyboard",
+  "version": "0.39.0",
+  "main": "index.html",
+  "host": {
+    "app": "premierepro",
+    "minVersion": "25.6.0"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "aiStoryboard",
+      "label": {
+        "default": "AI Storyboard"
+      },
+      "minimumSize": {
+        "width": 320,
+        "height": 300
+      },
+      "preferredDockedSize": {
+        "width": 420,
+        "height": 700
+      },
+      "preferredFloatingSize": {
+        "width": 520,
+        "height": 760
+      }
+    },
+    {
+      "type": "panel",
+      "id": "aiStoryboardToolbar",
+      "label": {
+        "default": "AI Storyboard Toolbar"
+      },
+      "minimumSize": {
+        "width": 220,
+        "height": 36
+      },
+      "maximumSize": {
+        "width": 4000,
+        "height": 200
+      },
+      "preferredDockedSize": {
+        "width": 640,
+        "height": 44
+      },
+      "preferredFloatingSize": {
+        "width": 640,
+        "height": 60
+      }
+    },
+    {
+      "type": "command",
+      "id": "makeFilm",
+      "label": {
+        "default": "Make Film (run every step)"
+      }
+    },
+    {
+      "type": "command",
+      "id": "syncAnimatic",
+      "label": {
+        "default": "Sync Animatic to Premiere"
+      }
+    },
+    {
+      "type": "command",
+      "id": "readCut",
+      "label": {
+        "default": "Read Cut from Active Sequence"
+      }
+    },
+    {
+      "type": "command",
+      "id": "fillCut",
+      "label": {
+        "default": "Fill Locked Cut"
+      }
+    },
+    {
+      "type": "command",
+      "id": "generateVoices",
+      "label": {
+        "default": "Generate Voices"
+      }
+    },
+    {
+      "type": "command",
+      "id": "generateImages",
+      "label": {
+        "default": "Generate Images"
+      }
+    },
+    {
+      "type": "command",
+      "id": "animate",
+      "label": {
+        "default": "Animate Shots"
+      }
+    },
+    {
+      "type": "command",
+      "id": "generateScore",
+      "label": {
+        "default": "Generate Score"
+      }
+    },
+    {
+      "type": "command",
+      "id": "stopAll",
+      "label": {
+        "default": "Abort (Stop All Jobs)"
+      }
+    },
+    {
+      "type": "command",
+      "id": "selfTest",
+      "label": {
+        "default": "Run Premiere Self-Test"
+      }
+    }
+  ],
+  "requiredPermissions": {
+    "network": {
+      "domains": "all"
+    },
+    "localFileSystem": "fullAccess",
+    "clipboard": "readAndWrite",
+    "launchProcess": {
+      "schemes": ["https"],
+      "extensions": []
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ai-storyboard-script",
+  "title": "AI Storyboard script",
+  "description": "A film script for the AI Storyboard plugin for Premiere Pro. Paste the filled-in JSON into the Script tab and press “Break down (rules)”: it is read exactly as written, with no AI involved. Only \"shots\" is required; leave out anything you have nothing to say about.",
+  "type": "object",
+  "required": [
+    "shots"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "The story's title."
+    },
+    "look": {
+      "type": "string",
+      "description": "The look every picture shares, in one or two sentences: medium, era, palette, light, lens feel. E.g. \"Photorealistic live-action film photography, warm glossy 1990s family Christmas film: golden practical light, saturated reds and greens, soft halation.\" Leave out to use the plugin's own setting."
+    },
+    "characters": {
+      "type": "array",
+      "description": "Everyone who appears or speaks. Each one gets a design sheet, which is sent with every shot they are in. A character named in a shot but not listed here is added with empty details.",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The name used in shots (\"who\") and lines (\"speaker\"). A group can be one entry: \"Choir\", \"Shoppers\"."
+          },
+          "description": {
+            "type": "string",
+            "description": "One sentence that identifies them at a glance: apparent age, gender, build, hair, signature outfit. Added to every shot prompt they are in."
+          },
+          "age": {
+            "type": "string",
+            "description": "Apparent age, e.g. \"9\" or \"late 30s\"."
+          },
+          "height": {
+            "type": "string",
+            "description": "Height in centimetres and how that compares to an average adult, e.g. \"about 130 cm tall, chest-high to an adult\". Decides how big the character is next to the others."
+          },
+          "build": {
+            "type": "string",
+            "description": "Body type, e.g. slight, stocky, athletic."
+          },
+          "face": {
+            "type": "string",
+            "description": "Face shape, skin tone, eyes, notable features."
+          },
+          "hair": {
+            "type": "string",
+            "description": "Colour, length and style."
+          },
+          "outfit": {
+            "type": "string",
+            "description": "The one outfit they wear through the film, with colours."
+          },
+          "colours": {
+            "type": "string",
+            "description": "Their two to four key colours."
+          },
+          "details": {
+            "type": "string",
+            "description": "Distinctive marks, accessories, things always with them."
+          },
+          "voice": {
+            "type": "string",
+            "description": "How they SOUND, for voice models that design a voice: gender, apparent age, pitch, pace, accent, texture. Nothing visual."
+          },
+          "voiceName": {
+            "type": "string",
+            "description": "A named voice of the text-to-speech provider in use (e.g. \"Charon\", \"Ryan\"). Leave out to use a designed or default voice."
+          },
+          "noSheet": {
+            "type": "boolean",
+            "description": "true for a name that is never seen (a voice only), so no design sheet is expected."
+          }
+        }
+      }
+    },
+    "locations": {
+      "type": "array",
+      "description": "Every place a shot is set in. Each one gets a reference picture (one wide view), which is sent with every shot set there.",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "The name used in shots (\"where\")."
+          },
+          "description": {
+            "type": "string",
+            "description": "One sentence that identifies the place. Added to every shot prompt set there."
+          },
+          "setting": {
+            "type": "string",
+            "description": "Kind of place, era, region, season."
+          },
+          "layout": {
+            "type": "string",
+            "description": "Architecture and how the space is arranged."
+          },
+          "props": {
+            "type": "string",
+            "description": "Key furniture and objects."
+          },
+          "lighting": {
+            "type": "string",
+            "description": "Default light sources and quality."
+          },
+          "colours": {
+            "type": "string",
+            "description": "Its key colours."
+          },
+          "details": {
+            "type": "string",
+            "description": "Anything else distinctive."
+          },
+          "noSheet": {
+            "type": "boolean",
+            "description": "true for something that is not a place to draw (a black screen for title cards)."
+          }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "description": "The shots, in story order. One shot is one continuous camera take; keep each within the video model's clip length (2 to 10 seconds by default).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "A short label for the shot, used on the timeline and placeholder card."
+          },
+          "who": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Characters VISIBLE in the shot, by name. Use [] when nobody is in frame. Someone who is only heard goes in \"lines\", not here."
+          },
+          "where": {
+            "type": "string",
+            "description": "The location's name."
+          },
+          "when": {
+            "type": "string",
+            "description": "Time of day, e.g. \"Night\", \"Dusk\"."
+          },
+          "framing": {
+            "type": "string",
+            "description": "Shot size and camera: \"close-up\", \"medium\", \"aerial wide, slow push-in\"."
+          },
+          "view": {
+            "type": "string",
+            "enum": ["front", "reverse", "left", "right"],
+            "description": "The wall of the place the camera faces, as seen from the entrance. \"front\": the far wall, the camera at the entrance (the default). \"reverse\": the entrance, from the far end. \"left\" / \"right\": the side walls. The location's picture of that side is used."
+          },
+          "duration": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "description": "Minimum length in seconds. The shot is stretched if its dialogue runs longer."
+          },
+          "action": {
+            "type": "string",
+            "description": "What happens, in plain words. Used for the image and the motion when \"image\" or \"motion\" is left out."
+          },
+          "image": {
+            "type": "string",
+            "description": "What the still frame shows: subject, action caught mid-moment, light, mood. Do not describe the characters' looks or the place again; their references carry that."
+          },
+          "motion": {
+            "type": "string",
+            "description": "What moves during the clip, and the camera move: \"static, he blinks and stops mid-word\", \"slow dolly left\"."
+          },
+          "video": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "voice",
+              "prompt"
+            ],
+            "description": "auto (default): driven by the voice when a visible character speaks, else by the motion prompt. voice: always driven by the voice. prompt: always from the motion prompt, nobody speaks."
+          },
+          "lines": {
+            "type": "array",
+            "description": "What is said during the shot, in order. Each line becomes a voice clip.",
+            "items": {
+              "type": "object",
+              "required": [
+                "text"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "speaker": {
+                  "type": "string",
+                  "description": "A character's name, or \"Narrator\" (the default) for narration. A speaker who is not in \"who\" is heard but not seen."
+                },
+                "text": {
+                  "type": "string",
+                  "description": "The words, exactly as spoken. No stage directions in here."
+                },
+                "delivery": {
+                  "type": "string",
+                  "description": "How it is said: \"whispering\", \"flat, emotionless singing\", \"suddenly cheerful\"."
+                },
+                "voice": {
+                  "type": "string",
+                  "description": "A voice for this one line, overriding the character's."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CEP extension manifest: the plugin for Premiere Pro versions before 25.6 (and later ones).
+     The UXP plugin for 25.6+ is described by manifest.json. Keep the two versions in step. -->
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.wegenit.aistoryboard" ExtensionBundleVersion="0.39.0" ExtensionBundleName="AI Storyboard" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ExtensionList>
+    <Extension Id="com.wegenit.aistoryboard.panel" Version="0.39.0" />
+    <Extension Id="com.wegenit.aistoryboard.panel2" Version="0.39.0" />
+    <Extension Id="com.wegenit.aistoryboard.panel3" Version="0.39.0" />
+    <Extension Id="com.wegenit.aistoryboard.panel4" Version="0.39.0" />
+    <Extension Id="com.wegenit.aistoryboard.toolbar" Version="0.39.0" />
+  </ExtensionList>
+  <ExecutionEnvironment>
+    <HostList>
+      <Host Name="PPRO" Version="[15.0,99.9]" />
+    </HostList>
+    <LocaleList>
+      <Locale Code="All" />
+    </LocaleList>
+    <RequiredRuntimeList>
+      <RequiredRuntime Name="CSXS" Version="9.0" />
+    </RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList>
+    <Extension Id="com.wegenit.aistoryboard.panel">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./cep/index.html</MainPath>
+          <ScriptPath>./cep/host.jsx</ScriptPath>
+          <CEFCommandLine>
+            <Parameter>--enable-nodejs</Parameter>
+            <Parameter>--mixed-context</Parameter>
+          </CEFCommandLine>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>true</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>AI Storyboard</Menu>
+          <Geometry>
+            <Size>
+              <Height>700</Height>
+              <Width>420</Width>
+            </Size>
+            <MinSize>
+              <Height>300</Height>
+              <Width>320</Width>
+            </MinSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+    <Extension Id="com.wegenit.aistoryboard.panel2">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./cep/index.html</MainPath>
+          <ScriptPath>./cep/host.jsx</ScriptPath>
+          <CEFCommandLine>
+            <Parameter>--enable-nodejs</Parameter>
+            <Parameter>--mixed-context</Parameter>
+          </CEFCommandLine>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>false</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>AI Storyboard 2</Menu>
+          <Geometry>
+            <Size>
+              <Height>700</Height>
+              <Width>420</Width>
+            </Size>
+            <MinSize>
+              <Height>300</Height>
+              <Width>320</Width>
+            </MinSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+    <Extension Id="com.wegenit.aistoryboard.panel3">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./cep/index.html</MainPath>
+          <ScriptPath>./cep/host.jsx</ScriptPath>
+          <CEFCommandLine>
+            <Parameter>--enable-nodejs</Parameter>
+            <Parameter>--mixed-context</Parameter>
+          </CEFCommandLine>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>false</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>AI Storyboard 3</Menu>
+          <Geometry>
+            <Size>
+              <Height>700</Height>
+              <Width>420</Width>
+            </Size>
+            <MinSize>
+              <Height>300</Height>
+              <Width>320</Width>
+            </MinSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+    <Extension Id="com.wegenit.aistoryboard.panel4">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./cep/index.html</MainPath>
+          <ScriptPath>./cep/host.jsx</ScriptPath>
+          <CEFCommandLine>
+            <Parameter>--enable-nodejs</Parameter>
+            <Parameter>--mixed-context</Parameter>
+          </CEFCommandLine>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>false</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>AI Storyboard 4</Menu>
+          <Geometry>
+            <Size>
+              <Height>700</Height>
+              <Width>420</Width>
+            </Size>
+            <MinSize>
+              <Height>300</Height>
+              <Width>320</Width>
+            </MinSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+    <Extension Id="com.wegenit.aistoryboard.toolbar">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./cep/toolbar.html</MainPath>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>true</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>AI Storyboard Toolbar</Menu>
+          <Geometry>
+            <Size>
+              <Height>60</Height>
+              <Width>640</Width>
+            </Size>
+            <MinSize>
+              <Height>36</Height>
+              <Width>220</Width>
+            </MinSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+  </DispatchInfoList>
+</ExtensionManifest>

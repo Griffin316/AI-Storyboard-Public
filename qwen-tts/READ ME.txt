@@ -1,0 +1,55 @@
+Qwen3-TTS voice server for AI Storyboard
+========================================
+
+Qwen3-TTS is an open voice model that runs on your own computer. It follows delivery notes
+("whispering, frightened") and can make a voice from a written description, so each character
+can have their own voice without any service or key.
+
+This folder holds a small server around the official qwen-tts package, and its installer.
+
+
+Install (Windows)
+-----------------
+In Premiere: AI Storyboard > Settings > Text to speech > "Qwen3-TTS (local)" > "Install Qwen3-TTS...".
+Or double-click install.bat in this folder.
+
+It needs an NVIDIA graphics card and about 25 GB of disk space, and downloads about 20 GB:
+  1. uv, a small tool that installs Python and packages (from astral.sh)
+  2. a private Python 3.12, used by nothing else
+  3. Qwen3-TTS and the PyTorch build that matches your graphics card
+  4. the three voice models (about 14 GB)
+
+Everything goes into  %LOCALAPPDATA%\AI Storyboard\qwen-tts  (the models go into the usual
+Hugging Face cache in your user folder). Running the installer again updates the server and
+skips what is already there.
+
+Linux / macOS: run  sh install.sh  in this folder.
+
+
+Use
+---
+The plugin starts the server by itself when a line needs it, and the server stops again after
+half an hour without work. To run it by hand, use start.bat (it then stays up until you close
+its window). The server listens on http://127.0.0.1:8017 and only on this computer.
+
+A voice is either
+  * a preset speaker: Ryan, Aiden (English), Vivian, Serena, Uncle_Fu, Dylan, Eric (Chinese),
+    Ono_Anna (Japanese), Sohee (Korean); every speaker can speak every supported language; or
+  * a description: "a ten-year-old American boy, light and high, soft-spoken".
+    The first line designs that voice and saves it (data\voices); later lines reuse it, so the
+    character sounds the same throughout. Change the wording to get a different voice.
+
+Delivery notes and described voices: the model that reuses a saved voice cannot take a delivery
+note. So for a described voice the plugin's "designedVoices" setting decides:
+  auto        a line with a delivery note is designed afresh from description + note (the note
+              is followed, the voice can differ a little from line to line); a line without one
+              uses the saved voice
+  consistent  always the saved voice; delivery notes are not used
+  expressive  always designed for the line
+Preset speakers follow delivery notes and always sound the same.
+
+
+Uninstall
+---------
+Delete  %LOCALAPPDATA%\AI Storyboard\qwen-tts  and, for the models, the folders named
+models--Qwen--Qwen3-TTS-...  in  %USERPROFILE%\.cache\huggingface\hub.

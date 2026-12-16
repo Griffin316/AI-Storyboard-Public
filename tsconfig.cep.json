@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "noLib": true,
+    "strict": false,
+    "noImplicitAny": false,
+    "target": "ES5",
+    "jsx": "preserve",
+    "types": []
+  },
+  "files": ["node_modules/types-for-adobe/Premiere/24.0/index.d.ts", "types/extendscript-host.d.ts", "cep/host.jsx"]
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Checked Twice",
+  "look": "Photorealistic live-action film photography, a warm glossy 1990s family Christmas film that turns cold: golden practical light at home, desaturated blue-white light outside it.",
+  "characters": [
+    {
+      "name": "Owen",
+      "description": "A nine-year-old boy with messy red-brown hair in a red reindeer sweater.",
+      "age": "9",
+      "height": "about 130 cm tall, chest-high to an adult",
+      "build": "small and slight",
+      "face": "round, fair, freckles, hazel eyes",
+      "hair": "messy red-brown, falling over his forehead",
+      "outfit": "red knitted reindeer sweater, jeans",
+      "colours": "red, cream, denim blue",
+      "voice": "A nine-year-old American boy, light and high, soft-spoken, a little hesitant"
+    },
+    {
+      "name": "Dan",
+      "description": "Owen's father, a sturdy man around forty in a blue plaid shirt.",
+      "age": "40",
+      "hair": "short dark brown",
+      "outfit": "blue plaid flannel shirt, dark trousers",
+      "voice": "An American man around forty, warm baritone, unhurried"
+    }
+  ],
+  "locations": [
+    {
+      "name": "Hollis Living Room",
+      "description": "A warm 1990s suburban living room dressed for Christmas.",
+      "setting": "American suburb, 1990s, December evening",
+      "props": "tall Christmas tree, brick fireplace, plaid sofa, small round frosted window",
+      "lighting": "firelight and string lights, golden and soft"
+    },
+    {
+      "name": "Black",
+      "noSheet": true
+    }
+  ],
+  "shots": [
+    {
+      "title": "Star on the tree",
+      "who": [
+        "Dan",
+        "Owen"
+      ],
+      "where": "Hollis Living Room",
+      "when": "Evening",
+      "framing": "medium wide",
+      "duration": 3,
+      "image": "Father lifts his son to place a gold star on top of a tall Christmas tree, fireplace glowing, warm saturated reds and greens",
+      "motion": "slow dolly left",
+      "lines": [
+        {
+          "speaker": "Dan",
+          "delivery": "warm",
+          "text": "There you go, buddy."
+        }
+      ]
+    },
+    {
+      "title": "Singing through the wall",
+      "who": [
+        "Owen"
+      ],
+      "where": "Owen's Bedroom",
+      "when": "Night",
+      "framing": "close-up",
+      "duration": 2,
+      "image": "The boy in bed, blanket pulled up to his eyes, dark bedroom, terrified",
+      "motion": "static, his eyes dart toward the wall",
+      "lines": [
+        {
+          "speaker": "Dan",
+          "delivery": "muffled through the wall, singing in his sleep, emotionless",
+          "text": "...gonna find out who's naughty or nice..."
+        }
+      ]
+    },
+    {
+      "title": "Title card one",
+      "who": [],
+      "where": "Black",
+      "framing": "full frame",
+      "duration": 3,
+      "video": "prompt",
+      "image": "Black screen with white serif text: AT TEN, EVERY CHILD IS COUNTED.",
+      "motion": "text fades in"
+    }
+  ]
+}
