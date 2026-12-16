@@ -49,6 +49,8 @@ An AI coding agent can't open Premiere, so the tests run the whole panel against
 `test/fake-extendscript.js` models projects, sequences, tracks and clips, and runs the bridge script as the old
 JavaScript Premiere uses. Releases are then tried in the real program.
 
+The working rules the coding agent follows are in [CLAUDE.md](CLAUDE.md).
+
 ```
 npm install
 npm test             # 292 tests
