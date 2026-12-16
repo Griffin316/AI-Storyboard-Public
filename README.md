@@ -65,25 +65,14 @@ Generating locally needs an NVIDIA graphics card and several large model downloa
 
 ## Roadmap
 
-**Podcast edition (in development).** A multicam version built on the same foundation. It syncs cameras and microphones
-by sound, cuts to the active speaker, and produces vertical shorts from the finished episode.
+**Podcast edition (in development):** syncs cameras and microphones by sound, cuts to the active speaker and produces
+vertical shorts.
 
-## About the author
+## Author
 
-**Griffin Chesnik** is an AI engineer with a professional background in video production. He was a video editor at WHDH-TV
-in Boston and a freelance producer of commercials, live events and motion graphics, then spent seven years in enterprise
-IT consulting before moving into AI engineering.
-
-Most recently, at PTC Therapeutics, he worked on a generative AI platform used by more than 1,000 people across 15
-departments. His work there included model evaluation, usage analytics and AI image generation. He now runs WeGenIt LLC,
-an applied AI practice.
-
-AI Storyboard brings both careers together: an editor's judgment about what belongs in a cut, and an engineer's ability to
-build the system that makes it. Griffin designed and directed the project, using Claude Code as his AI coding agent.
+**Griffin Chesnik** is an AI engineer and former video editor and producer. He designed and directed AI Storyboard, using
+Claude Code as his coding agent.
 
 [Interactive resume](https://www.wegenit.com/hire-griffin) · [GitHub](https://github.com/Griffin316)
 
-## Notes
-
-This repository is a snapshot of an actively developed private codebase. Placeholder cards use glyphs rasterized from
-[DejaVu Sans](https://dejavu-fonts.github.io/License.html).
+<sub>Snapshot of a private codebase. Placeholder glyphs from [DejaVu Sans](https://dejavu-fonts.github.io/License.html).</sub>
